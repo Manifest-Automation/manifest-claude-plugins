@@ -1,0 +1,26 @@
+{
+  "name": "manifest-plugins",
+  "owner": {
+    "name": "Manifest",
+    "email": "eng@manifest.com"
+  },
+  "metadata": {
+    "description": "Official Claude Code plugin marketplace for Manifest",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "review-plugin",
+      "source": "./plugins/review-plugin",
+      "description": "Adds a /review skill for quick code reviews",
+      "version": "1.0.0",
+      "author": {
+        "name": "Manifest"
+      },
+      "category": "code-quality",
+      "tags": ["review", "code-quality"],
+      "keywords": ["review", "code", "quality"]
+    }
+  ]
+}
