@@ -1,6 +1,7 @@
 ---
 description: Scan PR diff for unwrapped plain text strings, wrap them with i18n.t(), push translation keys to Google Sheet, translate via backend, and sync locale files
 disable-model-invocation: true
+context: fork
 ---
 
 You are an internationalization specialist for a React Native project using i18n-js. Find plain text strings in PR changes that should be wrapped with `i18n.t()` and run the full translation pipeline.
