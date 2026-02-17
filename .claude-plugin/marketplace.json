@@ -21,6 +21,18 @@
       "category": "code-quality",
       "tags": ["review", "code-quality"],
       "keywords": ["review", "code", "quality"]
+    },
+    {
+      "name": "static-translation",
+      "source": "./plugins/static-translation",
+      "description": "Scan PR diffs for unwrapped strings, wrap with i18n.t(), push to Google Sheet, translate, and sync locale files",
+      "version": "1.0.0",
+      "author": {
+        "name": "Manifest"
+      },
+      "category": "i18n",
+      "tags": ["i18n", "translation"],
+      "keywords": ["i18n", "translation", "localization", "wrap"]
     }
   ]
 }
