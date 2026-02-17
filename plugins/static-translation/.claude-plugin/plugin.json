@@ -1,0 +1,5 @@
+{
+  "name": "static-translation",
+  "description": "Scan PR diffs for unwrapped strings, wrap with i18n.t(), push to Google Sheet, translate, and sync locale files",
+  "version": "1.0.0"
+}
