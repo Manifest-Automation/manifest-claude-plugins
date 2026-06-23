@@ -21,6 +21,18 @@
       "category": "code-quality",
       "tags": ["review", "code-quality"],
       "keywords": ["review", "code", "quality"]
+    },
+    {
+      "name": "cloudflare-plugin",
+      "source": "./plugins/cloudflare-plugin",
+      "description": "Scaffold a new web app on the Astro (static) + Cloudflare Pages Functions + D1 + cron Worker stack",
+      "version": "1.0.0",
+      "author": {
+        "name": "Manifest"
+      },
+      "category": "scaffolding",
+      "tags": ["cloudflare", "scaffolding", "web-app"],
+      "keywords": ["cloudflare", "pages", "workers", "d1", "astro", "scaffold", "cron"]
     }
   ]
 }

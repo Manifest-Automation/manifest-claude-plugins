@@ -1,0 +1,11 @@
+name = "__PROJECT_NAME__"
+compatibility_date = "2026-06-01"
+compatibility_flags = ["nodejs_compat"]   # required if Functions import the Anthropic SDK or any Node built-in (crypto, Buffer, ...)
+pages_build_output_dir = "./dist"          # this key marks the config as a PAGES project (not a Worker)
+
+# Same database the cron Worker binds. Create once with `wrangler d1 create __PROJECT_NAME__-db`
+# and paste the printed id over __DATABASE_ID__ here AND in sync-worker/wrangler.toml.
+[[d1_databases]]
+binding = "DB"                             # available as env.DB inside every Function
+database_name = "__PROJECT_NAME__-db"
+database_id = "__DATABASE_ID__"

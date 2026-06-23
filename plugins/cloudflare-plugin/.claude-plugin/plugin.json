@@ -1,0 +1,5 @@
+{
+  "name": "cloudflare-plugin",
+  "description": "Scaffold a new web app on Cloudflare Pages Functions + D1 + a cron Worker (Astro static frontend)",
+  "version": "1.0.0"
+}

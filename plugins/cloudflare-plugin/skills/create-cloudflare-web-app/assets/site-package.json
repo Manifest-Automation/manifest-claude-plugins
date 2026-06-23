@@ -1,0 +1,20 @@
+{
+  "name": "__PROJECT_NAME__",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "pages:dev": "wrangler pages dev dist/",
+    "deploy": "astro build && wrangler pages deploy dist/ --commit-dirty=true"
+  },
+  "dependencies": {
+    "astro": "^5.7.10"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "wrangler": "^4.79.0"
+  }
+}

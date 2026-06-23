@@ -1,0 +1,20 @@
+name = "__PROJECT_NAME__-cron"
+main = "index.js"
+compatibility_date = "2026-06-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false                        # no public *.workers.dev URL — this Worker is cron-only
+
+# Cron schedule is UTC. "0 13 * * *" = 13:00 UTC daily.
+# https://developers.cloudflare.com/workers/configuration/cron-triggers/
+[triggers]
+crons = ["0 13 * * *"]
+
+# Same database as the Pages project.
+[[d1_databases]]
+binding = "DB"
+database_name = "__PROJECT_NAME__-db"
+database_id = "__DATABASE_ID__"
+
+[vars]
+# Non-secret config only. Secrets go in via `wrangler secret put` (run inside sync-worker/).
+APP_ENV = "production"
